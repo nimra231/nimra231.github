@@ -1,0 +1,7 @@
+Going with Option 1 — plain static HTML/CSS on GitHub Pages, and it's already live. It just makes sense for where I'm at — my HTML/CSS is still basic, I'm learning as I go, and honestly all I really need is to link out to my GitHub repos and notebooks. No live demos, no backend, nothing fancy required.
+
+I did look at two other options first. One was a JSON-driven setup — basically a bit of JavaScript that pulls my projects from a data file instead of me hardcoding everything into the HTML. The other was going full framework/CMS route, like Next.js or Framer on Vercel. I ruled out the framework option pretty quickly — it's way beyond what I actually know right now, and it means managing more tools and accounts for something my site doesn't even need yet. The JSON idea is more tempting, and I'll probably move to it eventually, but not yet — I've only got a few projects up (OfficeBridge Pro doesn't even have a live link yet), so hand-editing HTML is still totally manageable. Didn't want to force myself into learning JS I don't need right now just because it sounds "better."
+
+Can I actually maintain this? Yeah, easily — it's exactly the skill level I already have, and adding a new project is just adding a text block and a link, nothing new to learn.
+
+Does it show my work the way it needs to be shown? Also yes — my stuff just needs to link out to repos/notebooks, and a plain <a> tag does that job fine without needing any extra setup.
